@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Japanese Kana Quiz</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script defer src="js/main.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>かなトライ！ KanaTry!</h1>
+            <p>Test your knowledge of Hiragana and Katakana!</p>
+        </div>
+        
+        <div class="settings" id="settings">
+            <h2>Choose Your Challenge</h2>
+            <div class="char-type-buttons">
+                <button class="char-type-btn hiragana-btn active" data-type="hiragana">Hiragana</button>
+                <button class="char-type-btn katakana-btn" data-type="katakana">Katakana</button>
+                <button class="char-type-btn both-btn" data-type="both">Both</button>
+            </div>
+            <p id="description">Practice your Hiragana reading skills!</p>
+            <button class="start-btn" id="start-btn">Start Game!</button>
+        </div>
+        
+        <div class="game-container" id="game-container">
+            <div class="stats">
+                <div class="stat-box">
+                    <div class="stat-label">Score</div>
+                    <div class="stat-value" id="score">0</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-label">Time Left</div>
+                    <div class="stat-value" id="time-left">60</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-label">Streak</div>
+                    <div class="stat-value" id="streak">0</div>
+                    <div class="stat-label" style="font-size: 0.8rem; margin-top: 5px;">Best: <span id="best-streak">0</span></div>
+                </div>
+            </div>
+            
+            <div class="character-display">
+                <div class="character" id="character">あ</div>
+                <div class="question">What is the romaji for this character?</div>
+            </div>
+            
+            <form class="answer-form" id="answer-form">
+                <input type="text" id="answer-input" placeholder="Type your answer..." autocomplete="off">
+                <button type="submit" class="submit-btn">Submit Answer</button>
+            </form>
+            
+            <div class="result" id="result"></div>
+        </div>
+        
+        <div class="game-over" id="game-over">
+            <h2>Game Over!</h2>
+            <div class="final-stats">
+                <div class="final-stat">
+                    <div class="final-stat-label">Final Score</div>
+                    <div class="final-stat-value" id="final-score">0</div>
+                </div>
+                <div class="final-stat">
+                    <div class="final-stat-label">Best Streak</div>
+                    <div class="final-stat-value" id="final-best-streak">0</div>
+                </div>
+                <div class="final-stat">
+                    <div class="final-stat-label">Characters</div>
+                    <div class="final-stat-value" id="final-char-type">Hiragana</div>
+                </div>
+            </div>
+            <button class="play-again-btn" id="play-again-btn">Play Again</button>
+        </div>
+        
+        <div class="instructions">
+            <h3>How to Play</h3>
+            <ul>
+                <li>Choose between Hiragana, Katakana, or both</li>
+                <li>A character will appear on screen</li>
+                <li>Type the romaji (English letters) for that character</li>
+                <li>Press Enter or click Submit to check your answer</li>
+                <li>You have 60 seconds to get as many correct as possible</li>
+                <li>Build streaks for bonus points!</li>
+            </ul>
+        </div>
+        
+        <div class="footer">
+            <p>Practice makes perfect! Keep learning Japanese kana.</p>
+        </div>
+    </div>
+</body>
+</html>
